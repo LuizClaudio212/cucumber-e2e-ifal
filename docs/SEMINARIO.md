@@ -14,7 +14,7 @@
 - Gherkin: Funcionalidade, Cenário, Dado, Quando, Então, E.
 - Mostrar `features/tarefas.feature` e uma definição em `tarefas.steps.js`.
 - Explicar `Before`/`After`: preparação, isolamento, captura e limpeza.
-- Mostrar `npm install`, `npx playwright install chromium` e `npm test`.
+- Mostrar `npm ci`, `npx playwright install chromium` e `npm test`.
 
 ## 3. Demonstração e interpretação — integrante 3 (4 min)
 
@@ -22,7 +22,7 @@
 - Abrir `relatorios/cucumber.html` e explicar estados e passos reais.
 - Um cenário negativo aprovado significa que a validação ocorreu como esperado.
 - Mostrar o registro do grupo, a dificuldade realmente observada e a solução.
-- Se houver impedimento, usar relatório ou vídeo de execução anterior, identificando que não é ao vivo.
+- Se houver impedimento técnico, apresentar um vídeo curto da execução. Usar o relatório HTML local para mostrar os passos e as capturas.
 
 ## 4. Comparação e conclusão — integrante 4 (4 min)
 

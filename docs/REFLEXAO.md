@@ -1,8 +1,8 @@
 # Reflexão sobre a execução
 
-A execução dos testes automatizados foi realizada utilizando Cucumber.js e Playwright, com Node.js 22 e navegador Chromium.
+A execução dos testes automatizados foi realizada utilizando Cucumber.js e Playwright, com Node.js 22.23.5 e navegador Chromium em Linux. Os relatórios HTML e JSON dessa execução estão na pasta `relatorios/`.
 
-Foram executados dois cenários, totalizando 14 passos. Ambos os cenários foram aprovados, sem ocorrência de falhas, com tempo total de execução de aproximadamente 2,223 segundos.
+Foram executados dois cenários, totalizando 14 passos. Ambos os cenários foram aprovados, sem ocorrência de falhas.
 
 O primeiro cenário validou o cadastro de uma tarefa com título preenchido, verificando a mensagem de sucesso, a exibição do item na lista e sua permanência após a atualização da página.
 
