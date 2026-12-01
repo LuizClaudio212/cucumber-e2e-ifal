@@ -20,12 +20,12 @@ Pré-requisitos: Node.js 22, npm, acesso à internet para instalar dependências
 Na raiz do projeto, execute:
 
 ```bash
-npm install
+npm ci
 npx playwright install chromium
 npm test
 ```
 
-No Linux, se faltarem bibliotecas do sistema, use `npx playwright install --with-deps chromium`. Depois da primeira instalação, versionem o `package-lock.json` gerado; os demais integrantes podem usar `npm ci` no lugar de `npm install`.
+No Linux, se faltarem bibliotecas do sistema, use `npx playwright install --with-deps chromium`.
 
 O servidor e o navegador são iniciados e encerrados automaticamente para cada cenário. Não é necessário rodar `npm start` antes dos testes. Para abrir o sistema manualmente, use `npm start` e visite <http://127.0.0.1:3000> (Ctrl+C encerra o servidor).
 
@@ -37,7 +37,7 @@ npm test
 Remove-Item Env:BROWSER_VISIBLE
 ```
 
-No Bash: `BROWSER_VISIBLE=1 npm test`. Para executar somente um cenário: `npm test -- --tags @principal` ou `npm test -- --tags @negativo`.
+No Bash: `BROWSER_VISIBLE=1 npm test`. Para executar somente um cenário: `npm test -- --tags '@principal'` ou `npm test -- --tags '@negativo'`.
 
 ## Resumo dos cenários
 
@@ -54,7 +54,7 @@ O percurso cobre navegador, interface, requisições HTTP reais à API local e a
 - `relatorios/cucumber.json`: resultado estruturado produzido pela ferramenta.
 - GitHub Actions: executa os testes após push, pull request ou acionamento manual e publica os arquivos como artefato.
 
-**Antes da entrega:** executar `npm test` ou o workflow, conferir os estados reais, registrar os resultados em `docs/REFLEXAO.md`, salvar os relatórios gerados e versioná-los. Um teste negativo aprovado significa que o sistema recusou corretamente a entrada inválida, não que o teste falhou.
+A execução registrada teve 2 cenários e 14 passos aprovados. No caso negativo, a aprovação indica que o sistema recusou o cadastro sem título. Abra o HTML localmente para ver as capturas. Cada execução substitui os dois relatórios, inclusive quando você filtra por uma tag. Para gerar novamente o registro completo, execute `npm test` sem filtro.
 
 ## Organização
 
