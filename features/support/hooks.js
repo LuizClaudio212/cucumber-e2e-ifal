@@ -10,7 +10,7 @@ Before(async function () {
   this.server = server;
   this.url = url;
   const visible = process.env.BROWSER_VISIBLE === '1';
-  this.browser = await chromium.launch({ headless: !visible, slowMo: visible ? 250 : 0 });
+  this.browser = await chromium.launch({ headless: !visible, slowMo: visible ? 1000 : 0 });
   this.context = await this.browser.newContext({ viewport: { width: 1100, height: 760 } });
   this.page = await this.context.newPage();
   this.page.setDefaultTimeout(10000);

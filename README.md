@@ -2,11 +2,11 @@
 
 IFAL — Campus Maceió | Bacharelado em Sistemas de Informação | Qualidade de Software
 
-Projeto didático para demonstrar BDD e automação de testes de ponta a ponta em um cadastro de tarefas local. O Cucumber interpreta cenários em Gherkin; o Playwright controla o Chromium; as verificações usam `node:assert/strict`.
+Projeto didático para demonstrar BDD e automação de testes de ponta a ponta em um quadro de tarefas local. O TaskLab permite criar listas, adicionar e excluir tarefas, reordená-las dentro de cada lista e excluir uma lista com confirmação. O Cucumber interpreta os cenários em Gherkin, o Playwright controla o Chromium e as verificações usam `node:assert/strict`.
 
 ## Ferramentas e versões
 
-| Ferramenta | Versão adotada |
+| Ferramenta | Versão para reproduzir os testes |
 |---|---|
 | Node.js | 22.x (com npm) |
 | Cucumber.js (`@cucumber/cucumber`) | 12.2.0 |
@@ -29,7 +29,7 @@ No Linux, se faltarem bibliotecas do sistema, use `npx playwright install --with
 
 O servidor e o navegador são iniciados e encerrados automaticamente para cada cenário. Não é necessário rodar `npm start` antes dos testes. Para abrir o sistema manualmente, use `npm start` e visite <http://127.0.0.1:3000> (Ctrl+C encerra o servidor).
 
-Para visualizar o navegador durante o teste, no PowerShell:
+No PowerShell, os comandos abaixo abrem o navegador e desaceleram as ações do Playwright em um segundo.
 
 ```powershell
 $env:BROWSER_VISIBLE = '1'
@@ -37,7 +37,7 @@ npm test
 Remove-Item Env:BROWSER_VISIBLE
 ```
 
-No Bash: `BROWSER_VISIBLE=1 npm test`. Para executar somente um cenário: `npm test -- --tags '@principal'` ou `npm test -- --tags '@negativo'`.
+No Bash, use `BROWSER_VISIBLE=1 npm test`. Para filtrar os cenários por recurso, use `npm test -- --tags "@ordem"`, por exemplo. As outras tags são `@principal`, `@negativo`, `@listas` e `@exclusao`.
 
 ## Resumo dos cenários
 
@@ -45,6 +45,10 @@ No Bash: `BROWSER_VISIBLE=1 npm test`. Para executar somente um cenário: `npm t
 |---|---|---|
 | Fluxo principal | Abrir lista vazia, preencher título fictício, adicionar e recarregar página | Confirmação de sucesso, exatamente uma tarefa com o título e permanência após recarga. |
 | Caso negativo | Abrir lista vazia, deixar o título vazio, adicionar e recarregar página | Mensagem de validação, zero tarefas e lista ainda vazia após recarga. |
+| Listas separadas | Criar outra lista, adicionar uma tarefa e recarregar a página | A tarefa aparece somente na lista escolhida. |
+| Reordenação | Arrastar a última tarefa para a primeira posição e recarregar a página | As três tarefas continuam na nova ordem. |
+| Exclusão de tarefa | Excluir uma entre duas tarefas e recarregar a página | A outra tarefa permanece na lista. |
+| Exclusão de lista | Cancelar a exclusão de uma lista com tarefa, depois confirmar e recarregar a página | O cancelamento preserva a lista. A confirmação remove a lista escolhida e suas tarefas. |
 
 O percurso cobre navegador, interface, requisições HTTP reais à API local e armazenamento em memória do servidor. Não cobre persistência após reinício, banco de dados, autenticação, concorrência, desempenho ou segurança abrangente. Cada teste usa uma instância independente do sistema; os dados são fictícios.
 
@@ -54,12 +58,14 @@ O percurso cobre navegador, interface, requisições HTTP reais à API local e a
 - `relatorios/cucumber.json`: resultado estruturado produzido pela ferramenta.
 - GitHub Actions: executa os testes após push, pull request ou acionamento manual e publica os arquivos como artefato.
 
-A execução registrada teve 2 cenários e 14 passos aprovados. No caso negativo, a aprovação indica que o sistema recusou o cadastro sem título. Abra o HTML localmente para ver as capturas. Cada execução substitui os dois relatórios, inclusive quando você filtra por uma tag. Para gerar novamente o registro completo, execute `npm test` sem filtro.
+A execução registrada teve seis cenários e 48 passos aprovados. No caso negativo, a aprovação indica que o sistema recusou o cadastro sem título. Abra o relatório HTML para ver as capturas e consulte a [reflexão sobre a execução](docs/REFLEXAO.txt).
+
+Cada execução substitui os dois relatórios locais, inclusive quando você filtra por uma tag. Para gerar novamente o registro completo, execute `npm test` sem filtro.
 
 ## Organização
 
 - `app/`: aplicação web local de demonstração.
-- `features/tarefas.feature`: especificação dos dois cenários em português.
+- `features/tarefas.feature`: especificação dos cenários em português.
 - `features/step_definitions/`: ligação dos passos Gherkin ao Playwright.
 - `features/support/`: preparação e limpeza dos ambientes de teste.
 - `docs/`: cenários, reflexão e material de apoio para o seminário.
