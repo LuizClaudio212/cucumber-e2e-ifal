@@ -3,8 +3,8 @@
 ## 1. Contexto e escopo — integrante 1 (3 min)
 
 - Teste E2E: percurso da ação do usuário até o resultado observável.
-- Sistema TaskLab: cadastro e consulta de tarefas locais com dados fictícios.
-- Dois cenários: fluxo principal e caso negativo.
+- TaskLab: quadro local com listas, cadastro, reordenação e exclusão de tarefas.
+- Seis cenários. Destacar o fluxo principal, o caso negativo e a reordenação por arraste.
 - Diagrama: Gherkin → Cucumber → passos JavaScript → Playwright → Chromium → interface/API → resultado na tela.
 - Escopo: navegador, interface, API e memória; não há banco de dados nem avaliação geral de segurança.
 
@@ -18,13 +18,15 @@
 
 ## 3. Demonstração e interpretação — integrante 3 (4 min)
 
-- Executar o cenário principal com navegador visível; se possível, rodar ambos.
+- Demonstrar o cenário principal ou a reordenação por arraste com o navegador visível. Para selecionar o arraste, usar `npm test -- --tags "@ordem"`.
 - Abrir `relatorios/cucumber.html` e explicar estados e passos reais.
 - Um cenário negativo aprovado significa que a validação ocorreu como esperado.
 - Mostrar o registro do grupo, a dificuldade realmente observada e a solução.
 - Se houver impedimento técnico, apresentar um vídeo curto da execução. Usar o relatório HTML local para mostrar os passos e as capturas.
 
 ## 4. Comparação e conclusão — integrante 4 (4 min)
+
+Nos slides 9 a 12, apresentar a execução completa registrada no relatório, abrir a captura da reordenação ou da confirmação de exclusão e explicar que a ordem e as exclusões são verificadas após recarregar a página. O armazenamento continua em memória enquanto o servidor está ativo.
 
 Comparação entre a combinação Cucumber.js + Playwright e o Cypress App (sem integração BDD adicional). Base documental; não houve execução do Cypress neste projeto.
 

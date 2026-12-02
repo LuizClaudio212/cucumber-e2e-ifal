@@ -3,28 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TaskLab | Lista de tarefas</title>
+  <title>TaskLab | Minhas listas</title>
   <link rel="stylesheet" href="/style.css">
   <script src="/app.js" defer></script>
 </head>
 <body>
+  <header class="site-header"><span class="brand">TaskLab</span></header>
   <main>
-    <header><span class="eyebrow">TASKLAB · AMBIENTE DIDÁTICO LOCAL</span><h1>Lista de tarefas</h1><p>Cadastre uma tarefa e consulte os itens da sua lista.</p></header>
-    <section class="panel" aria-labelledby="form-title">
-      <h2 id="form-title">Nova tarefa</h2>
-      <form id="task-form">
-        <label for="title">Título da tarefa</label>
-        <div class="form-row"><input id="title" name="titulo" type="text" placeholder="Ex.: Revisar cenários de teste" autocomplete="off"><button type="submit">Adicionar tarefa</button></div>
+    <div class="board-header">
+      <div>
+        <h1>Minhas listas</h1>
+        <p>Arraste as tarefas pela alça ou use as setas para mudar a ordem na lista.</p>
+      </div>
+      <form id="list-form">
+        <label for="list-name">Nome da lista</label>
+        <div class="form-row">
+          <input id="list-name" name="nome" placeholder="Ex.: Estudos" autocomplete="off">
+          <button id="create-list" class="primary" type="submit" disabled>Criar lista</button>
+        </div>
       </form>
+    </div>
+    <div class="feedback">
       <p role="alert" id="error" hidden></p>
       <p role="status" id="success" hidden></p>
-    </section>
-    <section class="panel" aria-labelledby="list-title">
-      <div class="list-header"><h2 id="list-title">Tarefas cadastradas</h2><span id="count" data-testid="task-count">Carregando...</span></div>
-      <p id="empty" hidden>Nenhuma tarefa cadastrada.</p>
-      <ul id="tasks" aria-label="Tarefas cadastradas"></ul>
-    </section>
-    <footer>Qualidade de Software · Aplicação de demonstração E2E</footer>
+    </div>
+    <p id="no-lists" class="empty-board" hidden>Nenhuma lista criada. Crie uma lista para adicionar tarefas.</p>
+    <div id="lists" class="board"></div>
   </main>
+
+  <template id="list-template">
+    <section class="list-card">
+      <div class="list-heading">
+        <div><h2></h2><p class="task-count" data-testid="task-count"></p></div>
+        <button type="button" class="delete-button delete-list">Excluir lista</button>
+      </div>
+      <p class="empty-list">Nenhuma tarefa cadastrada.</p>
+      <ul class="tasks"></ul>
+      <form class="task-form">
+        <label>Título da tarefa</label>
+        <div class="form-row">
+          <input name="titulo" placeholder="Ex.: Revisar testes" autocomplete="off">
+          <button class="primary" type="submit">Adicionar tarefa</button>
+        </div>
+      </form>
+    </section>
+  </template>
+
+  <template id="task-template">
+    <li class="task-row" data-testid="task-row">
+      <span class="drag-handle" data-testid="drag-handle" draggable="true" aria-hidden="true" title="Arrastar tarefa">⠿</span>
+      <span class="task-title" data-testid="task-title"></span>
+      <div class="task-actions">
+        <button class="move-button move-up" type="button" title="Mover para cima">↑</button>
+        <button class="move-button move-down" type="button" title="Mover para baixo">↓</button>
+        <button class="delete-button delete-task" type="button">Excluir</button>
+      </div>
+    </li>
+  </template>
+
+  <dialog id="delete-dialog" aria-labelledby="delete-title" aria-describedby="delete-description">
+    <form method="dialog">
+      <h2 id="delete-title">Excluir lista?</h2>
+      <p id="delete-description"></p>
+      <div class="dialog-actions">
+        <button value="cancel" autofocus>Cancelar</button>
+        <button value="delete" class="danger">Excluir lista</button>
+      </div>
+    </form>
+  </dialog>
 </body>
 </html>

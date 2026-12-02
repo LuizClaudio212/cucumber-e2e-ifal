@@ -1,0 +1,31 @@
+Reflexão sobre a execução
+
+Na execução registrada no relatório HTML, usamos Cucumber.js e Playwright com Node.js 22.21.0 e Chromium. Os seis cenários e os 48 passos passaram em aproximadamente 51,774 segundos.
+
+O primeiro cenário validou o cadastro de uma tarefa com título preenchido, verificando a mensagem de sucesso, a exibição do item na lista e sua permanência após a atualização da página.
+
+O segundo cenário validou o comportamento do sistema diante de uma tentativa de cadastro sem título, verificando a apresentação da mensagem de erro e a permanência da lista vazia.
+
+Os demais cenários verificaram que as tarefas ficam na lista escolhida, que a ordem definida por arraste aparece após recarregar a página e que a exclusão remove somente a tarefa ou a lista selecionada. Também verificamos que cancelar a exclusão de uma lista preserva suas tarefas.
+
+Resultados observados
+
+- CT01 — Cadastro de tarefa válida: aprovado.
+- CT02 — Impedir cadastro sem título: aprovado.
+- CT03 — Organizar tarefas em listas separadas: aprovado.
+- CT04 — Reordenar tarefas por arraste: aprovado.
+- CT05 — Excluir uma tarefa: aprovado.
+- CT06 — Cancelar e confirmar exclusão de lista: aprovado.
+- Total: 6 cenários e 48 passos aprovados.
+
+Limitação identificada
+
+A aplicação utiliza armazenamento em memória, portanto os dados não permanecem salvos após o encerramento do servidor. Os testes validam a permanência dos dados durante a atualização da página, mas não a persistência após reiniciar a aplicação.
+
+Dificuldade de execução no GitHub Actions
+
+Na versão inicial, o workflow parou ao instalar o Chromium no runner ubuntu-latest, que usava Ubuntu 26.04. Fixar o runner em Ubuntu 24.04 permitiu instalar o navegador e executar os dois cenários da época.
+
+Conclusão
+
+Os resultados demonstram que a combinação Cucumber.js e Playwright foi capaz de automatizar e validar os comportamentos definidos nos cenários. Também foi possível observar como a utilização do BDD permite descrever os testes em uma linguagem mais próxima da compreensão humana, enquanto o Playwright realiza as interações automatizadas com o navegador.

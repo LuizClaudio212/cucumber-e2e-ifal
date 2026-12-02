@@ -1,6 +1,6 @@
 # Cenários e escopo
 
-**Sistema-alvo:** TaskLab, aplicação web didática local. A interface usa HTML, CSS e JavaScript; uma API Node.js recebe e consulta tarefas, armazenadas em memória enquanto o servidor permanece em execução. Não há serviços externos.
+**Sistema-alvo** — TaskLab, aplicação web didática local. A interface usa HTML, CSS e JavaScript e se comunica com uma API Node.js. O servidor mantém as listas e a ordem das tarefas em memória enquanto está em execução.
 
 ## CT01 — Fluxo principal: cadastrar e consultar uma tarefa válida
 
@@ -15,6 +15,29 @@
 - Percurso: deixar o campo de título vazio e clicar em Adicionar tarefa; recarregar a página.
 - Resultado esperado: exibir `Informe o título da tarefa.`, manter zero tarefas e continuar com a lista vazia após a recarga.
 - Verificações: mensagem de validação, ausência de itens e contador zerado, antes/depois da recarga.
+
+## CT03 — Organizar tarefas em listas separadas
+
+- Partir da lista inicial vazia e criar a lista Estudos.
+- Cadastrar uma tarefa em Estudos e recarregar a página.
+- Verificar que somente Estudos contém a tarefa e que a lista inicial continua vazia.
+
+## CT04 — Reordenar tarefas por arraste
+
+- Cadastrar três tarefas na lista inicial.
+- Arrastar a terceira tarefa para a primeira posição pela alça e conferir a ordem completa.
+- Recarregar a página e conferir que as três tarefas continuam na mesma ordem.
+
+## CT05 — Excluir uma tarefa
+
+- Cadastrar duas tarefas, excluir uma delas e recarregar a página.
+- Verificar que a outra tarefa continua na lista e que o contador indica uma tarefa.
+
+## CT06 — Cancelar e confirmar a exclusão de uma lista
+
+- Criar outra lista e cadastrar uma tarefa nela.
+- Solicitar a exclusão, cancelar e verificar que a lista e a tarefa continuam disponíveis.
+- Solicitar a exclusão novamente, confirmar e recarregar a página. Verificar que apenas a lista inicial permanece.
 
 ## Delimitação
 
