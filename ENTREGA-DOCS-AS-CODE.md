@@ -8,13 +8,11 @@
 ## Links para a entrega
 
 - Repositório: [LuizClaudio212/cucumber-e2e-ifal](https://github.com/LuizClaudio212/cucumber-e2e-ifal).
-- Site configurado: [TaskLab no GitHub Pages](https://luizclaudio212.github.io/cucumber-e2e-ifal/).
+- Site publicado: [TaskLab no GitHub Pages](https://luizclaudio212.github.io/cucumber-e2e-ifal/).
 
-**Antes de entregar:** faça os commits, envie para `main`, habilite Pages com GitHub Actions e confirme que o site acima abre. A existência deste arquivo não comprova uma publicação concluída.
+O site está publicado pelo GitHub Actions no fork da conta `LuizClaudio212`. O histórico do projeto original e os commits da dupla foram preservados.
 
 ## Reflexão sobre Docs as Code
-
-Rascunho para a dupla revisar após publicar e conferir o site. O texto abaixo forma um único parágrafo, dividido em oito linhas no arquivo-fonte:
 
 Na abordagem Docs as Code, a documentação fica no mesmo repositório do sistema, facilitando acompanhar sua evolução.
 O histórico do Git permite identificar mudanças, comparar versões e recuperar conteúdo anterior.
@@ -29,11 +27,11 @@ Assim, a abordagem aproxima documentação e desenvolvimento, mas exige organiza
 
 | Critério | Evidência na implementação | Pontos |
 | --- | --- | --- |
-| Publicação | Workflow de build e deploy, com conferência da execução remota e da URL depois do push | 2,0 |
+| Publicação | Build e deploy aprovados no GitHub Actions, com o endereço público verificado | 2,0 |
 | Configuração | Nome, tagline, pt-BR, navbar, rodapé, cores e links de edição próprios | 2,0 |
 | Estrutura | Seis páginas, três categorias com índice, ordem e links internos | 2,0 |
 | Markdown/MDX | Três tipos de admonition, códigos com título e destaque, abas, tabela, imagem e Mermaid | 2,0 |
 | Início, Sobre e blog | Página inicial própria, nomes da dupla e post com dois autores | 1,0 |
-| Versionamento e reflexão | Commits reais da dupla e reflexão revisada antes de entregar | 1,0 |
+| Versionamento e reflexão | Histórico preservado, novos commits de Luiz Claudio e reflexão incluída | 1,0 |
 
 Confira os nomes da dupla e os links antes de enviar a atividade.
