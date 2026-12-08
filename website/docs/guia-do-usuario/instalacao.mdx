@@ -1,0 +1,87 @@
+---
+sidebar_position: 1
+title: Instalação
+description: Prepare o TaskLab no Windows ou Linux e execute a aplicação localmente.
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+Você precisará de **Git, Node.js 22.x e npm** para reproduzir o ambiente da aplicação e dos testes. O `package.json` da raiz declara Node.js 22. A documentação possui dependências próprias em `website/`.
+
+Confira `node -v`, `npm -v` e `git --version` no terminal. O primeiro deve mostrar uma versão `v22.x`. Instale o Node.js pelo [site oficial](https://nodejs.org/en/download) e o Git pelo [site do Git](https://git-scm.com/downloads), caso estejam ausentes.
+
+## Baixar e abrir o sistema
+
+Escolha seu sistema operacional. Os comandos abaixo são executados na pasta em que você guarda seus projetos.
+
+<Tabs groupId="sistema-operacional">
+  <TabItem value="windows" label="Windows (PowerShell)" default>
+
+```powershell title="PowerShell: preparar e iniciar o TaskLab" {4}
+git clone https://github.com/ZeNeto1/cucumber-e2e-ifal.git
+cd cucumber-e2e-ifal
+npm ci
+npm start
+```
+
+  </TabItem>
+  <TabItem value="linux" label="Linux (Bash)">
+
+```bash title="Bash: preparar e iniciar o TaskLab" {4}
+git clone https://github.com/ZeNeto1/cucumber-e2e-ifal.git
+cd cucumber-e2e-ifal
+npm ci
+npm start
+```
+
+  </TabItem>
+</Tabs>
+
+Abra [http://127.0.0.1:3000](http://127.0.0.1:3000) no navegador. Você verá o quadro **Minhas listas**, com a lista inicial **Minhas tarefas**. Para encerrar o servidor, pressione `Ctrl+C` no terminal.
+
+:::tip[Já tem uma cópia do projeto?]
+Abra a pasta existente e atualize-a com `git pull` antes de trabalhar, depois de salvar e resolver eventuais alterações locais. Não é necessário clonar o repositório novamente.
+:::
+
+## Preparar o navegador dos testes
+
+Para usar o sistema manualmente, seu navegador habitual basta. Para executar os testes automatizados, instale o Chromium gerenciado pelo Playwright:
+
+```bash title="Instalação do navegador dos testes"
+npx playwright install chromium
+```
+
+No Ubuntu, se faltarem bibliotecas de sistema, use `npx playwright install --with-deps chromium`. Essa instalação pode solicitar privilégios administrativos. O comando precisa de acesso à internet.
+
+Depois, siga [execução e cenários](../testes/execucao-e-cenarios.md).
+
+## Abrir a documentação localmente
+
+Em outro terminal, a partir da raiz do repositório:
+
+```bash title="Documentação em uma porta diferente"
+cd website
+npm ci
+npm run start -- --port 3001
+```
+
+Acesse [http://localhost:3001/cucumber-e2e-ifal/](http://localhost:3001/cucumber-e2e-ifal/). O prefixo do endereço corresponde ao nome do repositório usado na publicação.
+
+:::info[Dois projetos, duas pastas]
+Na raiz, `npm start` abre a aplicação TaskLab. Em `website/`, `npm run start` abre o Docusaurus. Use terminais separados e portas diferentes para executar ambos ao mesmo tempo.
+:::
+
+## Problemas comuns
+
+| Problema | O que conferir |
+| --- | --- |
+| `node` ou `npm` não encontrado | Reabra o terminal após instalar o Node.js e confira o PATH. |
+| Aviso de versão do Node | Use Node.js 22.x para a aplicação e os testes existentes. |
+| Porta 3000 ocupada | Encerre a outra instância do TaskLab antes de iniciar uma nova. |
+| Chromium ausente | Execute a instalação do navegador na raiz do projeto. |
+| Site da documentação sem estilos | Confira o prefixo `/cucumber-e2e-ifal/` no endereço e na configuração. |
+
+Ambiente pronto? Vá para [primeiros passos](./primeiros-passos.md).

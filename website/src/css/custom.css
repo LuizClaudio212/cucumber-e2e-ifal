@@ -1,0 +1,56 @@
+:root {
+  --ifm-color-primary: #2355a6;
+  --ifm-color-primary-dark: #204d95;
+  --ifm-color-primary-darker: #1e488d;
+  --ifm-color-primary-darkest: #193b74;
+  --ifm-color-primary-light: #275eb7;
+  --ifm-color-primary-lighter: #2862bf;
+  --ifm-color-primary-lightest: #3b76d6;
+  --ifm-color-primary-contrast-foreground: #fff;
+  --ifm-font-family-base: 'Segoe UI', 'Noto Sans', Arial, sans-serif;
+  --ifm-heading-font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --ifm-font-color-base: #172b46;
+  --ifm-heading-color: #17335d;
+  --ifm-background-color: #fff;
+  --ifm-background-surface-color: #fff;
+  --ifm-line-height-base: 1.7;
+  --ifm-code-font-size: 92%;
+  --ifm-navbar-shadow: none;
+  --ifm-global-radius: 6px;
+  --docusaurus-highlighted-code-line-bg: #2355a61a;
+  --tasklab-paper: #f4f7fc;
+  --tasklab-ink: #172b46;
+  --tasklab-muted: #52627a;
+  --tasklab-line: #d7e0ee;
+  --tasklab-board-shadow: #dce7f8;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #88b7ff;
+  --ifm-color-primary-dark: #62a0ff;
+  --ifm-color-primary-darker: #4f95ff;
+  --ifm-color-primary-darkest: #1672ff;
+  --ifm-color-primary-light: #aeceff;
+  --ifm-color-primary-lighter: #c1d9ff;
+  --ifm-color-primary-lightest: #fff;
+  --ifm-color-primary-contrast-foreground: #10223e;
+  --ifm-background-color: #14233a;
+  --ifm-background-surface-color: #1b2e49;
+  --ifm-font-color-base: #e0e8f5;
+  --ifm-heading-color: #eff4ff;
+  --tasklab-paper: #172940;
+  --tasklab-ink: #e0e8f5;
+  --tasklab-muted: #b2c1d6;
+  --tasklab-line: #3a506d;
+  --tasklab-board-shadow: #263e5c;
+  --docusaurus-highlighted-code-line-bg: #88b7ff26;
+}
+.navbar { border-bottom: 1px solid var(--tasklab-line); }
+.navbar__brand { font-family: var(--ifm-heading-font-family); font-size: 1.3rem; letter-spacing: -.04em; }
+.navbar__logo { height: 2rem; }
+.footer--dark { --ifm-footer-background-color: #17335d; --ifm-footer-color: #e0e8f5; --ifm-footer-link-color: #e0e8f5; }
+.footer__copyright { font-size: .85rem; margin-top: 1.5rem; }
+.theme-doc-markdown { max-width: 78ch; }
+.theme-doc-markdown img { border: 1px solid var(--tasklab-line); border-radius: 9px; }
+.theme-doc-markdown table { font-size: .92rem; }
+:focus-visible { outline: 3px solid var(--ifm-color-primary); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
