@@ -22,16 +22,3 @@ Em comparação com um editor de texto ou wiki, a revisão pode seguir o mesmo f
 Por outro lado, a configuração inicial exige familiaridade com terminal, Git, Node.js e ferramentas de publicação.
 Conflitos de edição e atualizações de dependências também precisam de atenção da equipe.
 Assim, a abordagem aproxima documentação e desenvolvimento, mas exige organização e manutenção contínua.
-
-## Conferência dos critérios
-
-| Critério | Evidência na implementação | Pontos |
-| --- | --- | --- |
-| Publicação | Build e deploy aprovados no GitHub Actions, com o endereço público verificado | 2,0 |
-| Configuração | Nome, tagline, pt-BR, navbar, rodapé, cores e links de edição próprios | 2,0 |
-| Estrutura | Seis páginas, três categorias com índice, ordem e links internos | 2,0 |
-| Markdown/MDX | Três tipos de admonition, códigos com título e destaque, abas, tabela, imagem e Mermaid | 2,0 |
-| Início, Sobre e blog | Página inicial própria, nomes da dupla e post com dois autores | 1,0 |
-| Versionamento e reflexão | Histórico preservado, novos commits de Luiz Claudio e reflexão incluída | 1,0 |
-
-Confira os nomes da dupla e os links antes de enviar a atividade.
