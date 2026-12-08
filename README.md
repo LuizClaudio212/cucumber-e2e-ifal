@@ -1,5 +1,19 @@
 # TaskLab — testes E2E com Cucumber.js e Playwright
 
+## Documentação Docs as Code
+
+A documentação de **Luiz Claudio / Jose Gouveia** está em [`website/`](website/README.md), com guia do usuário, arquitetura, API e testes. Para abrir o site localmente, em outro terminal:
+
+```bash
+cd website
+npm ci
+npm run start -- --port 3001
+```
+
+Abra [http://localhost:3001/cucumber-e2e-ifal/](http://localhost:3001/cucumber-e2e-ifal/). A publicação automática no GitHub Pages está configurada em [deploy.yml](.github/workflows/deploy.yml). Para publicar, habilite Pages com a origem GitHub Actions e envie as alterações à branch `main`.
+
+Consulte [a entrega e a reflexão](ENTREGA-DOCS-AS-CODE.md) e [o roteiro de commit e publicação](COMO-PUBLICAR.md).
+
 IFAL — Campus Maceió | Bacharelado em Sistemas de Informação | Qualidade de Software
 
 Projeto didático para demonstrar BDD e automação de testes de ponta a ponta em um quadro de tarefas local. O TaskLab permite criar listas, adicionar e excluir tarefas, reordená-las dentro de cada lista e excluir uma lista com confirmação. O Cucumber interpreta os cenários em Gherkin, o Playwright controla o Chromium e as verificações usam `node:assert/strict`.
@@ -50,7 +64,7 @@ No Bash, use `BROWSER_VISIBLE=1 npm test`. Para filtrar os cenários por recurso
 | Exclusão de tarefa | Excluir uma entre duas tarefas e recarregar a página | A outra tarefa permanece na lista. |
 | Exclusão de lista | Cancelar a exclusão de uma lista com tarefa, depois confirmar e recarregar a página | O cancelamento preserva a lista. A confirmação remove a lista escolhida e suas tarefas. |
 
-O percurso cobre navegador, interface, requisições HTTP reais à API local e armazenamento em memória do servidor. Não cobre persistência após reinício, banco de dados, autenticação, concorrência, desempenho ou segurança abrangente. Cada teste usa uma instância independente do sistema; os dados são fictícios.
+O percurso cobre navegador, interface, requisições HTTP reais à API local e armazenamento em memória do servidor. Não cobre persistência após reinício, banco de dados, autenticação, concorrência, desempenho ou segurança abrangente. Cada teste usa uma instância independente do sistema, com dados fictícios.
 
 ## Resultados e evidências
 
