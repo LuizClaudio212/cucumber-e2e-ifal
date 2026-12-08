@@ -63,7 +63,7 @@ Esse trecho ilustra o cenário. O arquivo do projeto também verifica o estado a
 
 - `relatorios/cucumber.html`: relatório navegável com passos e capturas anexadas.
 - `relatorios/cucumber.json`: resultado estruturado para processamento por ferramentas.
-- Aba [Actions do repositório](https://github.com/ZeNeto1/cucumber-e2e-ifal/actions): execução da suíte e artefatos de cada rodada.
+- Aba [Actions do repositório](https://github.com/LuizClaudio212/cucumber-e2e-ifal/actions): execução da suíte e artefatos de cada rodada.
 
 Uma aprovação no caso negativo significa que o sistema **recusou corretamente** um título vazio. Em caso de falha, consulte o primeiro passo que falhou, a mensagem da verificação e a captura anexada.
 

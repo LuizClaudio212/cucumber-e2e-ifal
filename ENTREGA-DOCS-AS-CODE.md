@@ -7,8 +7,8 @@
 
 ## Links para a entrega
 
-- Repositório: [ZeNeto1/cucumber-e2e-ifal](https://github.com/ZeNeto1/cucumber-e2e-ifal).
-- Site configurado: [TaskLab no GitHub Pages](https://zeneto1.github.io/cucumber-e2e-ifal/).
+- Repositório: [LuizClaudio212/cucumber-e2e-ifal](https://github.com/LuizClaudio212/cucumber-e2e-ifal).
+- Site configurado: [TaskLab no GitHub Pages](https://luizclaudio212.github.io/cucumber-e2e-ifal/).
 
 **Antes de entregar:** faça os commits, envie para `main`, habilite Pages com GitHub Actions e confirme que o site acima abre. A existência deste arquivo não comprova uma publicação concluída.
 

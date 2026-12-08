@@ -34,7 +34,7 @@ Abra [http://localhost:3001/cucumber-e2e-ifal/](http://localhost:3001/cucumber-e
 
 ## Fazer os commits pela conta LuizClaudio212
 
-Confira `git config user.name` e `git config user.email`. O e-mail deve estar vinculado à sua conta GitHub. A autenticação usada no push também precisa dar acesso ao repositório. Se não for colaborador, o proprietário precisa convidar `LuizClaudio212` em Settings → Collaborators. Aceite o convite antes do push.
+Confira `git config user.name` e `git config user.email`. O e-mail deve estar vinculado à sua conta GitHub. A autenticação usada no push também precisa dar acesso ao repositório. O repositório de publicação pertence à conta `LuizClaudio212`, que pode configurar o Pages diretamente em Settings.
 
 Não use o nome ou e-mail de outro integrante. O Git deve registrar o autor real de cada contribuição.
 
@@ -56,9 +56,9 @@ O `.gitignore` do site já exclui `node_modules/`, `.docusaurus/` e `build/`. Es
 
 Uma pessoa com permissão de administração no repositório deve abrir **Settings → Pages → Build and deployment → Source → GitHub Actions**. Se você não enxergar essa opção, peça ao proprietário para configurá-la.
 
-Depois, acompanhe o workflow **Documentação - GitHub Pages** na aba [Actions](https://github.com/ZeNeto1/cucumber-e2e-ifal/actions). Se o primeiro deploy falhou antes de habilitar Pages, reexecute o workflow. Também é possível iniciá-lo por **Run workflow**, na branch `main`.
+Depois, acompanhe o workflow **Documentação - GitHub Pages** na aba [Actions](https://github.com/LuizClaudio212/cucumber-e2e-ifal/actions). Se o primeiro deploy falhou antes de habilitar Pages, reexecute o workflow. Também é possível iniciá-lo por **Run workflow**, na branch `main`.
 
-O endereço configurado é [https://zeneto1.github.io/cucumber-e2e-ifal/](https://zeneto1.github.io/cucumber-e2e-ifal/). Somente considere publicado depois de os jobs de build e deploy passarem e o endereço abrir.
+O endereço configurado é [https://luizclaudio212.github.io/cucumber-e2e-ifal/](https://luizclaudio212.github.io/cucumber-e2e-ifal/). Somente considere publicado depois de os jobs de build e deploy passarem e o endereço abrir.
 
 ## Conferência final
 

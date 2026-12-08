@@ -71,4 +71,4 @@ O corpo dos erros tem o formato `{"erro":"mensagem"}`.
 O servidor se vincula a `127.0.0.1` e foi criado para demonstração local. Não há controle de usuários ou autorização. Publicar a documentação no GitHub Pages não publica nem protege esta API.
 :::
 
-O comportamento está implementado em [app/server.js](https://github.com/ZeNeto1/cucumber-e2e-ifal/blob/main/app/server.js). Para acompanhar o percurso de uma chamada, consulte a [arquitetura](./visao-geral.md). Os [testes](../testes/execucao-e-cenarios.md) mostram como verificar os fluxos pela interface.
+O comportamento está implementado em [app/server.js](https://github.com/LuizClaudio212/cucumber-e2e-ifal/blob/main/app/server.js). Para acompanhar o percurso de uma chamada, consulte a [arquitetura](./visao-geral.md). Os [testes](../testes/execucao-e-cenarios.md) mostram como verificar os fluxos pela interface.

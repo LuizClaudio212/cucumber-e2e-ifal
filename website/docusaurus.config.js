@@ -5,9 +5,9 @@ const config = {
   title: 'TaskLab',
   tagline: 'Organize tarefas. Entenda o sistema. Explore os testes.',
   favicon: 'img/tasklab.svg',
-  url: 'https://zeneto1.github.io',
+  url: 'https://luizclaudio212.github.io',
   baseUrl: '/cucumber-e2e-ifal/',
-  organizationName: 'ZeNeto1',
+  organizationName: 'LuizClaudio212',
   projectName: 'cucumber-e2e-ifal',
   trailingSlash: false,
   onBrokenLinks: 'throw',
@@ -17,13 +17,13 @@ const config = {
   presets: [['classic', {
     docs: {
       sidebarPath: './sidebars.js',
-      editUrl: 'https://github.com/ZeNeto1/cucumber-e2e-ifal/tree/main/website/',
+      editUrl: 'https://github.com/LuizClaudio212/cucumber-e2e-ifal/tree/main/website/',
     },
     blog: {
       blogTitle: 'Novidades do TaskLab',
       blogDescription: 'Evolução do sistema e da documentação.',
       showReadingTime: true,
-      editUrl: 'https://github.com/ZeNeto1/cucumber-e2e-ifal/tree/main/website/',
+      editUrl: 'https://github.com/LuizClaudio212/cucumber-e2e-ifal/tree/main/website/',
       onInlineTags: 'throw', onInlineAuthors: 'throw', onUntruncatedBlogPosts: 'throw',
       feedOptions: {type: ['rss', 'atom'], copyright: 'Luiz Claudio / Jose Gouveia'},
     },
@@ -39,7 +39,7 @@ const config = {
         {type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: 'Documentação'},
         {to: '/blog', label: 'Novidades', position: 'left'},
         {to: '/sobre', label: 'Sobre', position: 'left'},
-        {href: 'https://github.com/ZeNeto1/cucumber-e2e-ifal', label: 'GitHub', position: 'right'},
+        {href: 'https://github.com/LuizClaudio212/cucumber-e2e-ifal', label: 'GitHub', position: 'right'},
       ],
     },
     footer: {
@@ -55,7 +55,7 @@ const config = {
         ]},
         {title: 'Acompanhe', items: [
           {label: 'Sobre a dupla', to: '/sobre'},
-          {label: 'Código no GitHub', href: 'https://github.com/ZeNeto1/cucumber-e2e-ifal'},
+          {label: 'Código no GitHub', href: 'https://github.com/LuizClaudio212/cucumber-e2e-ifal'},
         ]},
       ],
       copyright: `Copyright © ${new Date().getFullYear()} Luiz Claudio / Jose Gouveia — IFAL Campus Maceió. Feito com Docusaurus.`,

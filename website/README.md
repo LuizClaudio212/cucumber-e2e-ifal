@@ -24,8 +24,8 @@ O build verifica links quebrados. Não envie `node_modules/`, `.docusaurus/` ou 
 
 ## Publicar
 
-No repositório `ZeNeto1/cucumber-e2e-ifal`, selecione **Settings → Pages → Source → GitHub Actions**. O workflow `.github/workflows/deploy.yml` instala as dependências desta pasta e publica `website/build/` após push em `main`. Em pull requests, ele apenas valida o build. Também pode ser executado manualmente em `main`.
+No repositório `LuizClaudio212/cucumber-e2e-ifal`, selecione **Settings → Pages → Source → GitHub Actions**. O workflow `.github/workflows/deploy.yml` instala as dependências desta pasta e publica `website/build/` após push em `main`. Em pull requests, ele apenas valida o build. Também pode ser executado manualmente em `main`.
 
-Endereço configurado: [https://zeneto1.github.io/cucumber-e2e-ifal/](https://zeneto1.github.io/cucumber-e2e-ifal/). Ele só estará disponível após uma publicação bem-sucedida.
+Endereço configurado: [https://luizclaudio212.github.io/cucumber-e2e-ifal/](https://luizclaudio212.github.io/cucumber-e2e-ifal/). Ele só estará disponível após uma publicação bem-sucedida.
 
 O arquivo `docusaurus.config.js` contém o proprietário, repositório e `baseUrl`. Se publicar em um fork, ajuste os três campos e os links de edição antes do build.
